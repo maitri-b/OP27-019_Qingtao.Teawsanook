@@ -407,3 +407,7 @@ noscript{display:block;padding:40px 20px;text-align:center}
 
 .item ul.hl{margin:8px 0 0;padding-left:18px}
 .item ul.hl li{margin:5px 0;font-size:15px;color:#34332f}
+
+.pics.grid3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.pics.grid3 .pf:last-child{grid-column:span 2}
+.pics.grid3 .pf:last-child img{aspect-ratio:16/10}
