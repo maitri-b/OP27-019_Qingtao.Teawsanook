@@ -31,7 +31,7 @@ function item(o){
 var HOTEL={name:"Atour Hotel Qingdao May Fourth Square City Hall",short:"Atour Hotel Qingdao May Fourth Square",city:"ชิงเต่า ย่านจัตุรัส 54",stars:"4 ดาว+",pics:["ho1","ho2","ho3","ho4","ho5","ho6"]};
 function stayCard(n){
   var lines={1:["คืนวันที่ 26 มี.ค. · ถึงที่พักหลังเที่ยงคืน (เครื่องลงที่ชิงเต่า 00:25 น. ของวันที่ 27 มี.ค.)","รับประทานอาหารเช้าที่ห้องอาหารโรงแรมในวันที่ 27 มี.ค."],2:["คืนวันที่ 27 มี.ค. · พักโรงแรมเดิม","รับประทานอาหารเช้าที่ห้องอาหารโรงแรมในวันที่ 28 มี.ค."],3:["คืนวันที่ 28 มี.ค. · พักโรงแรมเดิม","รับประทานอาหารเช้าที่ห้องอาหารโรงแรมในวันที่ 29 มี.ค."],4:["คืนวันที่ 29 มี.ค. · พักโรงแรมเดิม","รับประทานอาหารเช้าที่ห้องอาหารโรงแรมในวันที่ 30 มี.ค. ก่อนเดินทางไปสนามบิน"]};
-  var o={name:"คืนนี้พักที่ "+HOTEL.name,tag:"ที่พัก",tagc:"opt",p:["หรือเทียบเท่า "+HOTEL.stars+" · "+HOTEL.city+" · ห้องละ 2 ท่าน"].concat(lines[n]),link:["#/prep","ข้อควรรู้เรื่องห้องพัก"]};
+  var o={name:"คืนนี้พักที่ "+HOTEL.name,tag:"ที่พัก",tagc:"opt",p:["หรือเทียบเท่า "+HOTEL.stars+" · "+HOTEL.city+" · ห้องละ 2 ท่าน"].concat(lines[n])};
   if(n==1)o.pics=HOTEL.pics.map(function(p,i){return [p,HOTEL.name+" "+(i+1)]});
   return o;
 }
